@@ -21,4 +21,5 @@ RUN mkdir -p /etc/supervisor/conf.d
 COPY supervisord.conf /etc/supervisor/conf.d/supervisord.conf
 ## Start Supervisor (this starts Tomcat + Nginx)
 CMD ["supervisord", "-n"]
+##
 
